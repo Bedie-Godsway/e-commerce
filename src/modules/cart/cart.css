@@ -1,0 +1,41 @@
+/* cart.css - Peach inputs and button styles matching screenshots */
+
+.peach-input {
+  background-color: #FDF3E7;
+  border: 1px solid #1c1917;
+  color: #1c1917;
+  padding: 0.65rem 0.85rem;
+  font-size: 0.875rem;
+  width: 100%;
+}
+
+.peach-input:focus {
+  outline: none;
+  box-shadow: 0 0 0 1px #1c1917;
+}
+
+.peach-input::placeholder {
+  color: #78716c;
+}
+
+.btn-orange {
+  background-color: #F97316;
+  color: #ffffff;
+  font-weight: 700;
+  transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+.btn-orange:hover {
+  background-color: #EA580C;
+}
+
+.btn-peach {
+  background-color: #FDE5D2;
+  color: #1c1917;
+  font-weight: 700;
+  transition: background-color 0.15s ease;
+}
+
+.btn-peach:hover {
+  background-color: #FCD2B3;
+}

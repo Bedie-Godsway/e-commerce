@@ -1,0 +1,6 @@
+{
+  "name": "EMS - The E-Millenial Store",
+  "description": "Simple, responsive e-commerce web application featuring home hero, about, shop catalog, and persistent localStorage shopping cart.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EMS - The E-Millenial Store</title>
+    <meta name="description" content="EMS - The E-Millenial Store: Where millennials shop for cutting-edge gadgets, smart tech, and daily essentials." />
+    <meta property="og:title" content="EMS - The E-Millenial Store" />
+    <meta property="og:description" content="Where millennials shop for cutting-edge gadgets, smart tech, and daily essentials." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=Outfit:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Modular Stylesheet -->
+    <link rel="stylesheet" href="/src/style.css" />
+
+    <!-- External Libraries: Paystack Inline v2 & SweetAlert2 -->
+    <script src="https://js.paystack.co/v2/inline.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  </head>
+  <body class="bg-[#FBF5ED] text-stone-900 font-sans antialiased selection:bg-[#F97316]/20 selection:text-[#EA580C]">
+    
+    <!-- Navbar Component Root -->
+    <div id="navbar-root" class="h-20"></div>
+
+    <!-- Main Content Sections -->
+    <main>
+      <!-- Hero Intro Section Root -->
+      <div id="hero-root"></div>
+
+      <!-- About Section Root -->
+      <div id="about-root"></div>
+
+      <!-- Shop Products Section Root -->
+      <div id="shop-root"></div>
+    </main>
+
+    <!-- Footer Component Root -->
+    <div id="footer-root"></div>
+
+    <!-- Modals Roots (Cart, Alert & Paystack / Summary) -->
+    <div id="cart-modals-root"></div>
+    <div id="paystack-modals-root"></div>
+
+    <!-- Modular JavaScript Entry Point -->
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
